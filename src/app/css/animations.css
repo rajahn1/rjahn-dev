@@ -1,0 +1,74 @@
+/* ICON ARROWS HOVER */
+#arrows-left:hover,
+#arrows-right:hover {
+  cursor: pointer;
+}
+
+#light-left,
+#light-right,
+#dark-1-left,
+#dark-1-right,
+#dark-2-left,
+#dark-2-right {
+  transition: all 1s ease;
+}
+
+#arrows-left:hover #light-left {
+  transform: translateX(-25%);
+}
+
+#arrows-left:hover #dark-1-left {
+  transform: translateX(-70%);
+  opacity: 0;
+}
+#arrows-left:hover #dark-2-left {
+  transform: translateX(0);
+  opacity: 0.8;
+}
+#dark-2-left {
+  transform: translateX(50%);
+}
+
+#arrows-right:hover #light-right {
+  transform: translateX(18%);
+}
+
+#arrows-right:hover #dark-1-right {
+  transform: translateX(2%);
+  opacity: 0.8;
+}
+#arrows-right:hover #dark-2-right {
+  transform: translateX(70%) rotateY(80deg);
+  opacity: 0;
+}
+#dark-1-right {
+  transform: translateX(-40%);
+}
+
+/* HEADER NAV HOVER */
+
+nav a:hover {
+  color: var(--color-green-main);
+  cursor: pointer;
+}
+
+.cursor-name {
+  animation: cursor-anim 4s ease infinite alternate;
+}
+
+@keyframes cursor-anim {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  25% {
+    transform: translate3d(-100, -100, 0);
+  }
+  50% {
+    transform: translate3d(20, -200, 0) scale(0.8);
+  }
+
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 1;
+  }
+}
